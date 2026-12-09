@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Carla Rubio Espiñeira: software engineer in the making, working on data, AI governance and IoT" src="assets/header-light.svg" width="100%">
-</picture>
+<img src="assets/header.svg" width="100%" alt="Carla Rubio Espiñeira, Software Engineer (IoT, data, cloud, project management)">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/carlarubesp"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-carlarubesp-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
