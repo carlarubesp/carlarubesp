@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/carlarubesp"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-carlarubesp-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <img alt="Based in Spain" src="https://img.shields.io/badge/based_in-Spain-30363d?style=flat-square">
+  <img alt="Based in Seville" src="https://img.shields.io/badge/based_in-Seville,_Spain-30363d?style=flat-square">
   <img alt="Languages" src="https://img.shields.io/badge/ES_(native)_·_EN_(C1)-30363d?style=flat-square">
 </p>
 
@@ -49,7 +49,7 @@ I'm finishing my bachelor's thesis, a digital twin of the BlueBoat surface drone
 </tr>
 </table>
 
-### Away from the keyboard
+### Off the clock
 
 - **Video games.** I play a lot. My favourite games are *Celeste*, *Blue Prince* and *Zelda: Tears of the Kingdom*.
 - **Valorant coaching.** I'm an assistant coach for amateur Game Changers teams, and I wrote [scrim-discord-bot](https://github.com/carlarubesp/scrim-discord-bot) to keep our scrim channels organised.
