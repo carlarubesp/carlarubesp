@@ -12,24 +12,24 @@
 
 I build systems that **read data from the real world and react to it**. I'm a final-year Software Engineering student at the University of Seville, moving towards **IoT, cloud, data engineering, project management and AI governance**.
 
-### 🛰️ Now
+### Now
 
-- **Bachelor's thesis:** a digital twin of the BlueBoat surface drone in ROS 2 and Gazebo, to detect floating litter and fuel spills in rivers, lakes and ports.
+- **Bachelor's thesis:** a digital twin of the BlueBoat surface drone in ROS 2 and Gazebo, to detect floating litter and fuel spills in rivers, lakes and ports. Submission due 26 May 2027.
 - **autonomous-greenhouse:** actively developing it; see its [changelog](https://github.com/carlarubesp/autonomous-greenhouse/blob/main/CHANGELOG.md) for what is new.
 - **Learning:** data engineering and the EU AI Act in practice.
 
-### 📌 Featured projects
+### Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🌱 <a href="https://github.com/carlarubesp/autonomous-greenhouse">autonomous-greenhouse</a></h3>
+<h3><a href="https://github.com/carlarubesp/autonomous-greenhouse">autonomous-greenhouse</a></h3>
 <p>A self-adaptive greenhouse controller built on the MAPE-K loop. Five services talk over MQTT, a FastAPI knowledge base keeps the shared state, and every design choice is written down as an architecture decision record. Comes with CI and multi-arch Docker images.</p>
 <p><code>Python</code> <code>MQTT</code> <code>FastAPI</code> <code>Docker</code> <code>GitHub Actions</code></p>
 <br>
 </td>
 <td width="50%" valign="top">
-<h3>📊 <a href="https://github.com/carlarubesp/SMC-Clopper-Pearson">SMC-Clopper-Pearson</a></h3>
+<h3><a href="https://github.com/carlarubesp/SMC-Clopper-Pearson">SMC-Clopper-Pearson</a></h3>
 <p>Reproduction of an IEEE TSE paper on statistical model checking: Clopper-Pearson algorithms that need about 50% fewer simulations than the Okamoto bound, with every result checked against the paper.</p>
 <p><code>Python</code> <code>Statistics</code> <code>Formal verification</code></p>
 <br>
@@ -37,13 +37,13 @@ I build systems that **read data from the real world and react to it**. I'm a fi
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>🚤 <a href="https://github.com/carlarubesp/gemelo-digital-asv">gemelo-digital-asv</a></h3>
-<p>My bachelor's thesis: a digital twin of the BlueBoat autonomous surface vehicle, built on top of VRX, to monitor water bodies and spot litter and fuel spills. <i>In progress.</i></p>
+<h3><a href="https://github.com/carlarubesp/gemelo-digital-asv">gemelo-digital-asv</a></h3>
+<p>My bachelor's thesis: a digital twin of the BlueBoat autonomous surface vehicle, built on top of VRX, to monitor water bodies and spot litter and fuel spills. <i>In progress, due May 2027.</i></p>
 <p><code>ROS 2 Jazzy</code> <code>Gazebo</code> <code>VRX</code></p>
 <br>
 </td>
 <td width="50%" valign="top">
-<h3>⚖️ <a href="https://github.com/carlarubesp/eu-algorithmic-discrimination">eu-algorithmic-discrimination</a></h3>
+<h3><a href="https://github.com/carlarubesp/eu-algorithmic-discrimination">eu-algorithmic-discrimination</a></h3>
 <p>Essay on how algorithmic discrimination arises and how the GDPR and the EU AI Act respond to it, from soft law to concrete technical obligations.</p>
 <p><code>AI Act</code> <code>GDPR</code> <code>Fairness</code></p>
 <br>
@@ -51,7 +51,7 @@ I build systems that **read data from the real world and react to it**. I'm a fi
 </tr>
 </table>
 
-### 🧰 Tech I work with
+### Tech I work with
 
 <table>
 <tr>
@@ -90,7 +90,7 @@ I build systems that **read data from the real world and react to it**. I'm a fi
 </tr>
 </table>
 
-### 🎮 Beyond code
+### Beyond code
 
 - **Video games.** I play a lot. My favourites are *Celeste*, *Blue Prince* and *Zelda: Tears of the Kingdom*.
 - **Valorant coaching.** I'm an assistant coach for amateur Game Changers teams, and I wrote [scrim-discord-bot](https://github.com/carlarubesp/scrim-discord-bot) to keep our scrim channels organised.
@@ -99,4 +99,4 @@ I build systems that **read data from the real world and react to it**. I'm a fi
 
 ---
 
-<sub>💬 Open to collaborating on any project! The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/carlarubesp).</sub>
+<sub>Open to collaborating on any project! The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/carlarubesp).</sub>
