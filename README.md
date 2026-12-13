@@ -1,22 +1,20 @@
 <h1 align="center">Carla Rubio Espiñeira</h1>
 
-<p align="center"><i>Software Engineer · IoT · data · cloud · project management</i></p>
+<p align="center"><i>Software Engineer</i></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/carlarubesp"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-carlarubesp-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <img alt="Based in Seville" src="https://img.shields.io/badge/based_in-Seville,_Spain-30363d?style=flat-square">
-  <img alt="Languages" src="https://img.shields.io/badge/ES_·_EN_(C1)-30363d?style=flat-square">
+  <img alt="Based in Spain" src="https://img.shields.io/badge/based_in-Spain-30363d?style=flat-square">
+  <img alt="Languages" src="https://img.shields.io/badge/ES_(native)_·_EN_(C1)-30363d?style=flat-square">
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 I build systems that **read data from the real world and react to it**. I'm a final-year Software Engineering student at the University of Seville, moving towards **IoT, cloud, data engineering, project management and AI governance**.
 
-### Now
+### Working on
 
-- **Bachelor's thesis:** a digital twin of the BlueBoat surface drone in ROS 2 and Gazebo, to detect floating litter and fuel spills in rivers, lakes and ports. Submission due 26 May 2027.
-- **autonomous-greenhouse:** actively developing it; see its [changelog](https://github.com/carlarubesp/autonomous-greenhouse/blob/main/CHANGELOG.md) for what is new.
-- **Learning:** data engineering and the EU AI Act in practice.
+I'm finishing my bachelor's thesis, a digital twin of the BlueBoat surface drone in ROS 2 and Gazebo that detects floating litter and fuel spills in rivers, lakes and ports. It's due on 26 May 2027. Alongside it I keep developing [autonomous-greenhouse](https://github.com/carlarubesp/autonomous-greenhouse) (its [changelog](https://github.com/carlarubesp/autonomous-greenhouse/blob/main/CHANGELOG.md) has what's new), and I'm learning data engineering and how the EU AI Act works in practice.
 
 ### Featured projects
 
@@ -51,48 +49,9 @@ I build systems that **read data from the real world and react to it**. I'm a fi
 </tr>
 </table>
 
-### Tech I work with
+### Away from the keyboard
 
-<table>
-<tr>
-<td><b>Languages</b></td>
-<td>
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-<img alt="R" src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white">
-</td>
-</tr>
-<tr>
-<td><b>Backend &amp; messaging</b></td>
-<td>
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
-<img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-<img alt="MQTT" src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white">
-<img alt="Camunda" src="https://img.shields.io/badge/Camunda-FC5D0D?style=for-the-badge&logo=camunda&logoColor=white">
-</td>
-</tr>
-<tr>
-<td><b>IoT &amp; robotics</b></td>
-<td>
-<img alt="ROS 2" src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white">
-<img alt="Gazebo" src="https://img.shields.io/badge/Gazebo-F58113?style=for-the-badge">
-</td>
-</tr>
-<tr>
-<td><b>DevOps &amp; tooling</b></td>
-<td>
-<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
-<img alt="uv" src="https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge&logo=uv&logoColor=white">
-<img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white">
-<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-</td>
-</tr>
-</table>
-
-### Beyond code
-
-- **Video games.** I play a lot. My favourites are *Celeste*, *Blue Prince* and *Zelda: Tears of the Kingdom*.
+- **Video games.** I play a lot. My favourite games are *Celeste*, *Blue Prince* and *Zelda: Tears of the Kingdom*.
 - **Valorant coaching.** I'm an assistant coach for amateur Game Changers teams, and I wrote [scrim-discord-bot](https://github.com/carlarubesp/scrim-discord-bot) to keep our scrim channels organised.
 - **Reading.** A lot. There's always a book on the go.
 - **Anime.** *Frieren* is my favourite series (the flower field up top is a small nod to it).
