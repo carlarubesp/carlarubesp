@@ -8,54 +8,58 @@
   <img alt="Languages" src="https://img.shields.io/badge/ES_(native)_·_EN_(C1)-30363d?style=flat-square">
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="assets/mansion.webp" width="100%" alt="Blueprint of a mansion with a greenhouse, a boathouse, a garage and a courtroom in colour">
 
-I build systems that **read data from the real world and react to it**. I'm a final-year Software Engineering student at the University of Seville, moving towards **IoT, cloud, data engineering, project management and AI governance**.
+I'm a final-year Software Engineering student at the University of Seville. I build systems that **read data from the real world and react to it**, and I'm moving towards IoT, cloud, data engineering, project management and AI governance.
 
-### Working on
+## Working on
 
-I'm working on my bachelor's thesis, a digital twin of the BlueBoat surface drone in ROS 2 and Gazebo that detects floating litter and fuel spills in rivers, lakes and ports, and alongside it I keep developing [autonomous-greenhouse](https://github.com/carlarubesp/autonomous-greenhouse) (its [changelog](https://github.com/carlarubesp/autonomous-greenhouse/blob/main/CHANGELOG.md) has what's new). Apart from that, I am working on some interesting university projects and learning about everything I am interested in, like IoT and cloud.
+My bachelor's thesis, [a digital twin of a surface drone](https://github.com/carlarubesp/gemelo-digital-asv), and alongside it [autonomous-greenhouse](https://github.com/carlarubesp/autonomous-greenhouse), which I keep developing. Its [changelog](https://github.com/carlarubesp/autonomous-greenhouse/blob/main/CHANGELOG.md) has what's new.
 
-### Featured projects
+## Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🌱 <a href="https://github.com/carlarubesp/autonomous-greenhouse">autonomous-greenhouse</a></h3>
-<p>A self-adaptive greenhouse controller built on the MAPE-K loop. Five services talk over MQTT, a FastAPI knowledge base keeps the shared state, and every design choice is written down as an architecture decision record. Comes with CI and multi-arch Docker images.</p>
-<p><code>Python</code> <code>MQTT</code> <code>FastAPI</code> <code>Docker</code> <code>GitHub Actions</code></p>
-<br>
-</td>
-<td width="50%" valign="top">
-<h3>📊 <a href="https://github.com/carlarubesp/SMC-Clopper-Pearson">SMC-Clopper-Pearson</a></h3>
-<p>Reproduction of an IEEE TSE paper on statistical model checking: Clopper-Pearson algorithms that need about 50% fewer simulations than the Okamoto bound, with every result checked against the paper.</p>
-<p><code>Python</code> <code>Statistics</code> <code>Formal verification</code></p>
-<br>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🛥️ <a href="https://github.com/carlarubesp/gemelo-digital-asv">gemelo-digital-asv</a></h3>
-<p>My bachelor's thesis: a digital twin of the BlueBoat autonomous surface vehicle, built on top of VRX, to monitor water bodies and spot litter and fuel spills. <i>In progress.</i></p>
-<p><code>ROS 2 Jazzy</code> <code>Gazebo</code> <code>VRX</code></p>
-<br>
-</td>
-<td width="50%" valign="top">
-<h3>⚖️ <a href="https://github.com/carlarubesp/eu-algorithmic-discrimination">eu-algorithmic-discrimination</a></h3>
-<p>Essay on how algorithmic discrimination arises and how the GDPR and the EU AI Act respond to it, from soft law to concrete technical obligations.</p>
-<p><code>AI Act</code> <code>GDPR</code> <code>Fairness</code></p>
-<br>
-</td>
-</tr>
-</table>
+<a href="https://github.com/carlarubesp/autonomous-greenhouse"><img src="assets/greenhouse.webp" alt="Greenhouse, seen from above: watches 6 metrics and keeps its plants alive" width="330" align="left"></a>
 
-### Off the clock
+### [autonomous-greenhouse](https://github.com/carlarubesp/autonomous-greenhouse)
 
-- **Video games.** I play a lot. My favourite games are *Celeste*, *Blue Prince* and *Zelda: Tears of the Kingdom*.
+A self-adaptive greenhouse controller built on the MAPE-K loop. Five services talk over MQTT, a FastAPI knowledge base keeps the shared state, and every design choice is written down as an architecture decision record. Comes with CI and multi-arch Docker images.
+
+`Python` `MQTT` `FastAPI` `Docker` `GitHub Actions`
+
+<br clear="both">
+
+<a href="https://github.com/carlarubesp/xfuzzy-control-vehiculo"><img src="assets/garage.webp" alt="Garage, seen from above: parks itself in reverse and brakes in time" width="330" align="right"></a>
+
+### [xfuzzy-control-vehiculo](https://github.com/carlarubesp/xfuzzy-control-vehiculo)
+
+Neuro-fuzzy controllers that park a simulated vehicle in reverse. They steer it to the target line, brake before an obstacle and, if it ends up badly placed, drive forward and try again. Each one is chosen by how well it drives, not only by its training error.
+
+`Xfuzzy` `Neuro-fuzzy control` `Simulation`
+
+<br clear="both">
+
+<a href="https://github.com/carlarubesp/gemelo-digital-asv"><img src="assets/boathouse.webp" alt="Boathouse, seen from above: spots floating litter and fuel spills" width="330" align="left"></a>
+
+### [gemelo-digital-asv](https://github.com/carlarubesp/gemelo-digital-asv)
+
+My bachelor's thesis, in progress: a digital twin of the BlueBoat surface drone, built on top of VRX, that detects floating litter and fuel spills in rivers, lakes and ports.
+
+`ROS 2 Jazzy` `Gazebo` `VRX`
+
+<br clear="both">
+
+<a href="https://github.com/carlarubesp/eu-algorithmic-discrimination"><img src="assets/courtroom.webp" alt="Courtroom, seen from above: puts biased algorithms on trial" width="330" align="right"></a>
+
+### [eu-algorithmic-discrimination](https://github.com/carlarubesp/eu-algorithmic-discrimination)
+
+Essay on how algorithmic discrimination arises and how the GDPR and the EU AI Act respond to it, from soft law to concrete technical obligations.
+
+`AI Act` `GDPR` `Fairness`
+
+<br clear="both">
+
+## Off the clock
+
+- **Video games.** I play a lot. My favourite games are Celeste, Blue Prince and Zelda: Tears of the Kingdom. The blueprint and the rooms are a nod to Blue Prince.
 - **Valorant coaching.** I'm an assistant coach for amateur Game Changers teams, and I wrote [scrim-discord-bot](https://github.com/carlarubesp/scrim-discord-bot) to keep our scrim channels organised.
-- **Reading.** A lot. There's always a book on the go.
-- **Anime.** *Frieren* is my favourite series (the flower field up top is a small nod to it).
-
----
-
-<sub>Open to collaborating on any project! The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/carlarubesp).</sub>
+- **Reading.** There's always a book on the go, but my favourite will always be "The Name of the Wind" by Patrick Rothfuss.
